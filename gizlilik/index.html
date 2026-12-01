@@ -33,18 +33,32 @@ footer{color:var(--mute);font-size:13px;text-align:center}
 <div class="w">
   <p class="eyb">Selstep</p>
   <h1>Gizlilik Politikası<br><span style="color:var(--mute)">Privacy Policy</span></h1>
-  <p class="date">Yürürlük tarihi / Effective date: 26 Kasım 2026 · November 26, 2026</p>
+  <p class="date">Yürürlük tarihi / Effective date: 1 Aralık 2026 · December 1, 2026</p>
   <nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a><a href="../kosullar/">Kullanım şartları / Terms</a></nav>
 
   <section id="tr" lang="tr">
     <h2>Türkçe</h2>
-    <p class="sum">Kısaca: Notların ve projelerin yalnızca senin cihazında durur; Selstep'in geliştiricisi onları görmez. Tek istisna isteğe bağlı reklamlardır: "Reklam izle, 12 saat PRO"yu seçersen reklamı Google AdMob gösterir ve bunun için cihazına ait bazı bilgileri işler.</p>
+    <p class="sum">Kısaca: Giriş yapmazsan notların ve projelerin yalnızca senin cihazında durur. İstersen Google hesabınla giriş yapabilirsin; o zaman notların, projelerin ve dosyaların her cihazında görünsün diye Google'ın Firebase hizmetinde, yalnızca senin erişebileceğin bir alanda saklanır. Uygulama, hangi özelliklerin ne kadar kullanıldığını ve çökmeleri içerik göndermeden sayar. İsteğe bağlı reklamları Google AdMob gösterir. Hesabını ve buluttaki verilerini istediğin zaman silebilirsin.</p>
 
     <h3>Hangi verileri saklıyoruz</h3>
-    <p>Selstep'e yazdığın notlar, projeler, görevler, son tarihler ve uygulama ayarların (tema, dil, yazı boyutu gibi) yalnızca cihazının içinde saklanır. Bu veriler geliştiriciye ya da herhangi bir üçüncü tarafa gönderilmez. Selstep'in bir sunucusu, hesap sistemi ya da analiz aracı yoktur.</p>
+    <p>Selstep'e yazdığın notlar, projeler, görevler, son tarihler ve uygulama ayarların (tema, dil, yazı boyutu gibi) cihazının içinde saklanır. Giriş yapmadan kullanırsan bunlar cihazından çıkmaz. Ayarların ve hatırlatmaların her durumda yalnızca bu cihazda kalır.</p>
+
+    <h3 id="hesap">Google hesabıyla giriş ve bulut (isteğe bağlı)</h3>
+    <p>Google ile giriş yaparsan Selstep, Google'ın Firebase hizmetini kullanır:</p>
+    <ul>
+      <li><b>Hesap:</b> Firebase Authentication, Google hesabının adını, e-posta adresini, profil fotoğrafının bağlantısını ve sana özel bir kullanıcı kimliğini saklar. Şifren Selstep'e hiç gelmez.</li>
+      <li><b>Notlar, projeler, görevler:</b> her cihazında aynı olsun diye Cloud Firestore'da (Avrupa, Belçika) saklanır.</li>
+      <li><b>Fotoğraf ve dosyalar:</b> notlarına eklediğin dosyalar Cloud Storage'da (ABD) saklanır; kişi başı 2 GB.</li>
+    </ul>
+    <p>Bu verilere yalnızca kendi Google hesabınla erişebilirsin; güvenlik kuralları başka bir hesabın onlara erişmesine izin vermez. Veriler aktarılırken ve saklanırken şifrelenir. Selstep'in geliştiricisi bu verileri okumaz, satmaz, reklam için kullanmaz ve kimseyle paylaşmaz. Google bu verileri Selstep adına, <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik</a> koşullarına göre işler.</p>
+    <p>Çıkış yaptığında her şey buluttaysa notların bu cihazdan kaldırılır; tekrar giriş yapınca geri gelir.</p>
+
+    <h3>Kullanım istatistikleri ve çökme raporları</h3>
+    <p>Selstep'i geliştirmek için Google Analytics for Firebase ile hangi özelliklerin ne kadar kullanıldığını sayıyoruz (örneğin "proje oluşturuldu", "görev bitti", seçilen tema ve dil). Not, proje ya da görev başlıkları, metinler ve dosyalar asla gönderilmez. Reklam kimliği istatistik için toplanmaz. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de istatistik yalnızca izin varsa açılır.</p>
+    <p>Uygulama çöktüğünde ya da bir hata olduğunda Firebase Crashlytics; hatanın türünü, yerini, cihaz modelini ve Android sürümünü bize bildirir. Adın ve yazdıkların bu raporlara girmez.</p>
 
     <h3>Notlara eklenen fotoğraf ve dosyalar</h3>
-    <p>Bir nota fotoğraf, kamera ile çektiğin bir fotoğraf ya da başka bir dosya (ör. PDF, Word) eklediğinde, dosyayı Android'in kendi seçicisiyle sen seçersin; Selstep yalnızca seçtiğin dosyayı alır, fotoğraf galerine ya da dosyalarına genel erişim istemez. Eklenen dosyalar yalnızca cihazında, Selstep'in kendi alanında saklanır ve uygulama içinden aldığın yedek dosyasına dahil edilir. Geliştiriciye ya da herhangi bir üçüncü tarafa gönderilmez. Bir eki açtığında dosya, senin seçtiğin uygulamaya (ör. PDF okuyucu) yalnızca görüntülenmesi için verilir. Başka bir uygulamadan Paylaş › Selstep ile gönderdiğin yazı, link, fotoğraf ve dosyalar da aynı şekilde yalnızca seçtiğin nota ya da göreve, cihazında kaydedilir.</p>
+    <p>Bir nota fotoğraf, kamera ile çektiğin bir fotoğraf ya da başka bir dosya (ör. PDF, Word) eklediğinde, dosyayı Android'in kendi seçicisiyle sen seçersin; Selstep yalnızca seçtiğin dosyayı alır, fotoğraf galerine ya da dosyalarına genel erişim istemez. Eklenen dosyalar cihazında, Selstep'in kendi alanında saklanır ve uygulama içinden aldığın yedek dosyasına dahil edilir. Giriş yaptıysan, diğer cihazlarında da görünsün diye yukarıda anlatıldığı gibi senin bulut alanına da yüklenir; başka kimseyle paylaşılmaz. Bir eki açtığında dosya, senin seçtiğin uygulamaya (ör. PDF okuyucu) yalnızca görüntülenmesi için verilir. Başka bir uygulamadan Paylaş › Selstep ile gönderdiğin yazı, link, fotoğraf ve dosyalar da aynı şekilde yalnızca seçtiğin nota ya da göreve, cihazında kaydedilir.</p>
 
     <h3>Reklamlar (isteğe bağlı)</h3>
     <p>Selstep'te kendiliğinden açılan reklam yoktur. Menüdeki "Reklam izle, 12 saat PRO" düğmesine dokunursan, Google AdMob kısa bir reklam gösterir ve reklamı sonuna kadar izlersen PRO 12 saat açılır. Reklam altyapısı uygulamada bulunur ve Google tarafından sağlanır.</p>
@@ -64,18 +78,20 @@ footer{color:var(--mute);font-size:13px;text-align:center}
     <p>Widget'ı eklersen bugün yapılacak görevlerinin adları telefonunun ana ekranında görünür. Bu bilgiler cihazından çıkmaz; ana ekranını gören biri onları da görebilir. Widget'ı istediğin zaman ana ekrandan kaldırabilirsin.</p>
     <h3>İzinler</h3>
     <ul>
-      <li><b>İnternet:</b> Google Play ile satın alma ve geri yükleme için; bir de sen reklam izlemek istediğinde reklamı yüklemek için.</li>
+      <li><b>İnternet:</b> Google ile giriş ve bulut eşitlemesi, Google Play ile satın alma ve geri yükleme, kullanım istatistikleri ve çökme raporları için; bir de sen reklam izlemek istediğinde reklamı yüklemek için.</li>
       <li><b>Reklam kimliği:</b> yalnızca isteğe bağlı reklamlar için Google AdMob tarafından kullanılır.</li>
       <li><b>Bildirimler:</b> son tarih ve not hatırlatmaları için; yalnızca sen açarsan kullanılır.</li>
       <li><b>Biyometrik doğrulama:</b> yalnızca uygulama kilidini açarsan; doğrulamayı Android yapar.</li>
       <li><b>Açılışta başlama:</b> telefon yeniden başladığında hatırlatmaların kaybolmaması için.</li>
     </ul>
 
-    <h3>Verilerini silmek</h3>
+    <h3 id="hesap-silme">Hesabını ve verilerini silmek</h3>
     <p>Notlarını ve projelerini uygulama içinden silebilir, Çöp kutusunu boşaltabilirsin. Uygulamayı kaldırdığında cihazdaki tüm Selstep verileri silinir. Google hesabındaki Android yedeğini Google Drive ayarlarından yönetebilirsin.</p>
+    <p><b>Hesabını silmek:</b> Selstep'te Menü › Hesap › Hesabı sil'e dokun. Önce buluttaki tüm notların, projelerin, görevlerin, fotoğrafların ve dosyaların silinir, ardından hesabın silinir. Bu telefondaki veriler kalır; istersen onları da uygulama içinden silebilirsin.</p>
+    <p><b>Uygulamaya erişemiyorsan:</b> Selstep'in Google Play sayfasındaki geliştirici e-posta adresine, giriş yaptığın Google e-posta adresinden "Hesap silme" konulu bir e-posta gönder. Hesabını ve buluttaki tüm verilerini en geç 30 gün içinde sileriz ve sana haber veririz. Kullanım istatistikleri en fazla 14 ay, çökme raporları en fazla 90 gün saklanır ve kimliğinle ilişkilendirilmez.</p>
 
     <h3>Çocuklar</h3>
-    <p>Selstep okul ve iş kullanımı için tasarlanmıştır, çocuklara yönelik değildir. Geliştirici hiçbir kullanıcıdan kişisel veri toplamaz; isteğe bağlı reklamlar yukarıda anlatıldığı gibi Google tarafından sunulur.</p>
+    <p>Selstep okul ve iş kullanımı için tasarlanmıştır, çocuklara yönelik değildir.</p>
 
     <h3>Değişiklikler</h3>
     <p>Bu politika değişirse güncel hali bu sayfada, yeni yürürlük tarihiyle yayınlanır.</p>
@@ -86,13 +102,27 @@ footer{color:var(--mute);font-size:13px;text-align:center}
 
   <section id="en" lang="en">
     <h2>English</h2>
-    <p class="sum">In short: your notes and projects stay on your device; the developer of Selstep never sees them. The one exception is optional ads: if you choose "Watch an ad, get 12 hours of PRO", Google AdMob shows the ad and processes some information about your device to do so.</p>
+    <p class="sum">In short: if you don't sign in, your notes and projects stay only on your device. If you choose to sign in with Google, your notes, projects and files are stored in Google's Firebase service, in a space only you can reach, so they appear on all your devices. The app counts which features are used and records crashes without sending any content. Optional ads are shown by Google AdMob. You can delete your account and your cloud data at any time.</p>
 
     <h3>What we store</h3>
-    <p>The notes, projects, tasks and due dates you enter in Selstep, and your app settings (such as theme, language and text size), are stored only on your device. They are not sent to the developer or to any third party. Selstep has no server, no account system and no analytics tools.</p>
+    <p>The notes, projects, tasks and due dates you enter in Selstep, and your app settings (such as theme, language and text size), are stored on your device. If you use Selstep without signing in, they never leave your device. Your settings and reminders always stay on this device only.</p>
+
+    <h3 id="account">Sign in with Google and the cloud (optional)</h3>
+    <p>If you sign in with Google, Selstep uses Google's Firebase service:</p>
+    <ul>
+      <li><b>Account:</b> Firebase Authentication stores your Google account's name, email address, a link to your profile photo and a user ID of your own. Your password never reaches Selstep.</li>
+      <li><b>Notes, projects, tasks:</b> stored in Cloud Firestore (Europe, Belgium) so they are the same on all your devices.</li>
+      <li><b>Photos and files:</b> files you add to notes are stored in Cloud Storage (USA); 2 GB per person.</li>
+    </ul>
+    <p>Only you can reach this data, with your own Google account; security rules let no other account access it. It is encrypted in transit and at rest. The developer of Selstep does not read, sell, use for ads or share this data. Google processes it on Selstep's behalf under the <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a> terms.</p>
+    <p>When you sign out and everything is in the cloud, your notes are removed from this device; they come back when you sign in again.</p>
+
+    <h3>Usage statistics and crash reports</h3>
+    <p>To improve Selstep we count which features are used with Google Analytics for Firebase (for example "project created", "task done", the theme and language you pick). Note, project or task titles, any text and any files are never sent. No advertising ID is collected for statistics. In the European Economic Area, the UK and Switzerland statistics are on only with consent.</p>
+    <p>When the app crashes or hits an error, Firebase Crashlytics tells us the type and place of the error, the device model and the Android version. Your name and what you write are not part of these reports.</p>
 
     <h3>Photos and files added to notes</h3>
-    <p>When you add a photo, a photo taken with the camera or another file (for example a PDF or Word document) to a note, you pick it yourself with Android's own picker; Selstep only receives the file you choose and does not ask for general access to your photos or files. Added files are stored only on your device, in Selstep's own storage, and are included in the backup file you make in the app. They are not sent to the developer or to any third party. When you open an attachment, the file is handed to the app you choose (for example a PDF reader) only to show it. Text, links, photos and files you send from another app with Share › Selstep are likewise saved only on your device, in the note or task you choose.</p>
+    <p>When you add a photo, a photo taken with the camera or another file (for example a PDF or Word document) to a note, you pick it yourself with Android's own picker; Selstep only receives the file you choose and does not ask for general access to your photos or files. Added files are stored on your device, in Selstep's own storage, and are included in the backup file you make in the app. If you are signed in, they are also uploaded to your own cloud space as described above, so they appear on your other devices; they are not shared with anyone else. When you open an attachment, the file is handed to the app you choose (for example a PDF reader) only to show it. Text, links, photos and files you send from another app with Share › Selstep are likewise saved only on your device, in the note or task you choose.</p>
 
     <h3>Ads (optional)</h3>
     <p>Selstep shows no ads on its own. If you tap "Watch an ad, get 12 hours of PRO" in the Menu, Google AdMob shows a short ad, and if you watch it to the end PRO is on for 12 hours. The ad technology is part of the app and is provided by Google.</p>
@@ -112,18 +142,20 @@ footer{color:var(--mute);font-size:13px;text-align:center}
     <p>If you add the widget, the names of the tasks due today appear on your phone's home screen. This information does not leave your device; anyone who can see your home screen can see it too. You can remove the widget from your home screen at any time.</p>
     <h3>Permissions</h3>
     <ul>
-      <li><b>Internet:</b> for buying and restoring PRO through Google Play, and to load an ad when you choose to watch one.</li>
+      <li><b>Internet:</b> for Google sign-in and cloud sync, buying and restoring PRO through Google Play, usage statistics and crash reports, and to load an ad when you choose to watch one.</li>
       <li><b>Advertising ID:</b> used by Google AdMob only for the optional ads.</li>
       <li><b>Notifications:</b> for due-date and note reminders, used only if you turn them on.</li>
       <li><b>Biometrics:</b> only if you turn on the app lock; Android does the check.</li>
       <li><b>Run at startup:</b> so reminders survive a phone restart.</li>
     </ul>
 
-    <h3>Deleting your data</h3>
+    <h3 id="delete-account">Deleting your account and data</h3>
     <p>You can delete notes and projects in the app and empty the Trash. Uninstalling the app removes all Selstep data from the device. You can manage the Android backup in your Google account from the Google Drive settings.</p>
+    <p><b>Deleting your account:</b> in Selstep, tap Menu › Account › Delete account. All your notes, projects, tasks, photos and files in the cloud are deleted first, then your account. The data on this phone stays; you can delete it in the app too if you wish.</p>
+    <p><b>If you can't use the app:</b> email the developer address on Selstep's Google Play page from the Google address you signed in with, with the subject "Delete account". We delete your account and all your cloud data within 30 days and let you know. Usage statistics are kept for at most 14 months and crash reports for at most 90 days, and they are not linked to your identity.</p>
 
     <h3>Children</h3>
-    <p>Selstep is designed for school and work and is not directed at children. The developer collects no personal data from anyone; the optional ads are served by Google as described above.</p>
+    <p>Selstep is designed for school and work and is not directed at children.</p>
 
     <h3>Changes</h3>
     <p>If this policy changes, the updated version will be published on this page with a new effective date.</p>
